@@ -41,7 +41,6 @@ void testAddition() {
  });
  assertEquals("Division par zéro impossible", exception.getMessage());
  }
-}
 
  @Test
  void testNouvelleFonction() {
@@ -49,3 +48,4 @@ void testAddition() {
  assertEquals(10, calculatrice.multiplication(2, 5));
  assertEquals(-10, calculatrice.multiplication(2, -5));
  }
+}
